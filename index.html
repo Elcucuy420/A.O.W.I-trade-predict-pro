@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A.O.W.I Pro HUD</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🤖 A.O.W.I Actions HUD</h1>
+    <p>Upload your MT4/MT5 screenshots. Full 24H predictive HUD.</p>
+  </header>
+
+  <main>
+    <input type="file" id="fileInput" multiple>
+    <button onclick="analyze()">Analyze</button>
+    <section id="hud"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
